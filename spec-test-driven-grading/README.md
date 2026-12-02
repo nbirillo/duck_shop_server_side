@@ -1,6 +1,6 @@
 # Teacher-Only Build
 
-This folder contains the teacher materials for the Spec/Test-Driven Development module.
+This folder contains the teacher materials for the Test-Driven and Spec-Driven Development topic.
 You'll find answer keys, grading tools, exercise notes, hints, and examples here.
 **Important: Don't share this folder with students!**
 
@@ -30,7 +30,7 @@ These are separate folders, so you can share either one without accidentally inc
 
 ## Where should I start?
 
-If you're teaching this module, start with [`teacher/README.md`](teacher/README.md).
+If you're teaching this topic, start with [`teacher/README.md`](teacher/README.md).
 It's the main guide to the teacher materials, including answer keys, grading instructions, and notes for each exercise.
 Here are a few other useful places:
 

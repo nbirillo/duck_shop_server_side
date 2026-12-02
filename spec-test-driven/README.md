@@ -1,19 +1,19 @@
-# Spec/Test-Driven Development with AI in Kotlin
+# Test-Driven and Spec-Driven Development
 
-Welcome to the **Spec- and Test-Driven Development with AI in Kotlin** module!
-This module is based on the [Duck Shop server-side course](https://github.com/nbirillo/duck_shop_server_side).
-If you want to build the Duck Shop project from scratch, you can start with that course. 
-But you don't have to! This module is self-contained, so you can also start directly from here.
+Welcome to the **Test-Driven and Spec-Driven Development** topic!
+This topic is based on the [Backend Development topic](https://github.com/nbirillo/duck_shop_server_side).
+If you want to build the Duck Shop project from scratch, you can start with that topic. 
+But you don't have to! This topic is self-contained, so you can also start directly from here.
 
 ## What will you learn?
 
 AI agents are getting better and better at writing code. But how do we know if the code they write is actually correct?
-That's exactly what we'll focus on in this module!
+That's exactly what we'll focus on in this topic!
 
 **You'll learn how to write specifications and tests, let an AI agent implement the feature, and then check if the result is correct.**
 
 The main goal isn't to practise writing Kotlin code. Instead, we'll focus on how to describe what we want, decide what correct behavior means, and verify that an implementation actually does what we expect.
-You can use any AI agent you like, either local or hosted. We've tested the exercises with five local models and one frontier model, and designed the module to be **agent-agnostic**.
+You can use any AI agent you like, either local or hosted. We've tested the exercises with five local models and one frontier model, and designed the topic to be **agent-agnostic**.
 So you don't need to learn how to use one specific agent. The ideas you'll learn here should work with different tools!
 
 ## Before you start
@@ -30,7 +30,7 @@ If something fails, check your setup first. All exercises depend on `:core`, so 
 
 ## Running the app
 
-You don't actually need to run the server for this module. All exercises are checked using tests.
+You don't actually need to run the server for this topic. All exercises are checked using tests.
 But if you want to start the Duck Shop server, you can use the **Duck Shop server (bootRun)** run configuration in your IDE (available in `.run/`).
 Or run it manually:
 
@@ -39,7 +39,7 @@ cd ../server
 ./gradlew bootRun
 ```
 
-Note that `server/` sits next to this folder in the main course repository. If you only have `spec-test-driven/`, it won't be there.
+Note that `server/` sits next to this folder in the main repository. If you only have `spec-test-driven/`, it won't be there.
 
 ## One important rule
 
@@ -49,7 +49,7 @@ All your work should be done in `exercises/`.
 
 ## Where should you start?
 
-The module has several exercises. Each one has its own README with instructions, commands, and information about what you need to submit.
+The topic has several exercises. Each one has its own README with instructions, commands, and information about what you need to submit.
 Here's a quick overview:
 
 ### Main exercises

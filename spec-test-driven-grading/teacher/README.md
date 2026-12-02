@@ -1,6 +1,6 @@
 # Teacher Pack
 
-Welcome to the teacher materials for the Spec/Test-Driven Development module!
+Welcome to the teacher materials for the Test-Driven and Spec-Driven Development topic!
 This folder contains everything you need to teach and grade the exercises: answer keys, hints, grading instructions, experiment results, and checklists for working with AI agents.
 **Please don't share this folder with students!**
 

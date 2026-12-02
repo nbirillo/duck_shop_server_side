@@ -54,7 +54,7 @@ The goal is a specification that another developer — human or AI — can use w
 
 Write tests for the behavior your specification requires.
 **This is the most important deliverable.**
-Throughout the module, you've seen why: a tool can tell you whether a test passes, but it can't decide which behavior your business contract should require.
+Throughout the topic, you've seen why: a tool can tell you whether a test passes, but it can't decide which behavior your business contract should require.
 That's your responsibility.
 Your tests should make those decisions visible.
 
